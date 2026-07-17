@@ -1,0 +1,6 @@
+spec.json
+spec.json.bak
+deck.html
+*.local.html
+.DS_Store
+node_modules/

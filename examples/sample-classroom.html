@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Cold Pipeline Install: Predictable Pipeline in 60 Days Without Hiring a Single SDR</title>
+
+<style>
+ :root{--bg:#ffffff;--ink:#000000;--ink2:#333333;--ink3:#666666;--accent:#c9a227;--hair:rgba(0,0,0,.2)}
+ *{margin:0;padding:0;box-sizing:border-box}
+ body{background:var(--bg);color:var(--ink);font-family:Arial, Helvetica, sans-serif;font-weight:400;line-height:1.7;-webkit-font-smoothing:antialiased}
+ .bar{position:fixed;top:0;left:0;height:2px;background:var(--accent);width:0;z-index:99;transition:width .1s}
+ .s{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:8vh 7vw;position:relative;border-bottom:1px solid var(--hair);}
+ .s.honest-loser .eyebrow{color:#b3311f}.s.honest-loser .eyebrow .tick{background:#b3311f}
+ .inner{max-width:900px;width:100%}
+ .eyebrow{font-size:11px;letter-spacing:.32em;text-transform:uppercase;color:var(--accent);display:flex;align-items:center;gap:12px;margin-bottom:24px;font-weight:500}
+ .eyebrow .tick{width:28px;height:1px;background:var(--accent)}
+ h2{font-family:Arial, Helvetica, sans-serif;font-weight:700;font-size:clamp(2rem,5.5vw,4rem);line-height:1.06;letter-spacing:0;max-width:20ch;}
+ h2 em{font-style:normal;color:inherit;text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:.11em;text-underline-offset:.14em}
+ p{color:var(--ink2);font-size:clamp(1rem,1.6vw,1.2rem);margin-top:22px;max-width:56ch}
+ ul{margin:26px 0 0 1.1rem;color:var(--ink2);max-width:56ch}
+ li{margin-bottom:12px}
+ .stats{display:flex;gap:48px;margin-top:36px;flex-wrap:wrap}
+ .v{font-family:Arial, Helvetica, sans-serif;font-size:clamp(1.5rem,3.4vw,2.4rem);color:var(--accent);font-weight:500}
+ .l{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--ink3);margin-top:8px}
+ .note{margin-top:34px;padding:14px 18px;border-left:2px solid var(--hair);color:var(--ink3);font-size:.86rem;max-width:56ch}
+ .note b{color:var(--ink2);font-weight:500}
+ .idx{position:absolute;bottom:4vh;right:5vw;font-family:Arial, Helvetica, sans-serif;font-size:11px;color:var(--ink3)}
+ .fadeup{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+ .fadeup.in{opacity:1;transform:none}
+ @media print{.s{min-height:auto;page-break-after:always;border:none}.fadeup{opacity:1;transform:none}.bar{display:none}}
+ @media (max-width:600px){.s{padding:6vh 7vw}.stats{gap:28px}}
+</style></head><body>
+<div class="bar" id="bar"></div>
+
+  <section class="s hero" data-beat="hero">
+    <div class="inner fadeup">
+      <div class="eyebrow"><span class="tick"></span>FOR AGENCY OWNERS</div>
+      <h2>Your next client shouldn't depend on <em>who you know</em>.</h2>
+      <p>If your pipeline lives inside your relationships and dies when the referrals slow down, this is for you. We'll show you how to install a cold outbound system that books qualified calls on a schedule — in 60 days, without hiring a single SDR.</p>
+      
+      
+      <div class="note"><b>say:</b> Open with a pause after the headline. Let them feel it before you move. The people in this room have all had the panic month. You don't need to describe it yet — just name it.</div>
+    </div>
+    <div class="idx">01</div>
+  </section>
+
+  <section class="s origin" data-beat="origin">
+    <div class="inner fadeup">
+      <div class="eyebrow"><span class="tick"></span>WHY THIS EXISTS</div>
+      <h2>I ran an agency on referrals for three years. Then <em>the calls stopped</em>.</h2>
+      <p>No inbound. No plan B. I'd built a business on relationships, which meant I'd built it on luck. That month taught me that being good at the work is not the same as having a business. So I learned cold email — not as a tactic, but as survival.</p>
+      
+      
+      <div class="note"><b>say:</b> Tell the real version. The number in your account. The client you took on even though you knew they were a bad fit, because you needed the revenue. The slide is sparse on purpose — the story is yours to tell out loud.</div>
+    </div>
+    <div class="idx">02</div>
+  </section>
+
+  <section class="s problem" data-beat="problem">
+    <div class="inner fadeup">
+      <div class="eyebrow"><span class="tick"></span>THE ACTUAL PROBLEM</div>
+      <h2>Referrals aren't a pipeline. <em>They're a prayer</em>.</h2>
+      <p>You're good at what you do. The problem is no one finds you — they have to be told about you. That's not a business model. That's a reputation with an expiration date, and no amount of great work changes the math.</p>
+      
+      
+      <div class="note"><b>say:</b> Don't soften this. The people in the room are nodding. Give them permission to stop calling it networking and start calling it what it is.</div>
+    </div>
+    <div class="idx">03</div>
+  </section>
+
+  <section class="s agitate" data-beat="agitate">
+    <div class="inner fadeup">
+      <div class="eyebrow"><span class="tick"></span>WHAT IT COSTS</div>
+      <h2>Every month you <em>can't forecast</em> is a month you can't grow.</h2>
+      <p>You can't hire into uncertainty. You can't fire bad-fit clients when you have no backup. You can't plan six months ahead when you don't know what next month looks like. The ceiling on a referral-only agency isn't the market — it's the randomness of who happens to mention your name this week.</p>
+      
+      
+      <div class="note"><b>say:</b> The agitate isn't doom — it's accurate. Name what they're already privately thinking. They've done this math. They just haven't said it out loud in a room.</div>
+    </div>
+    <div class="idx">04</div>
+  </section>
+
+  <section class="s proof" data-beat="proof">
+    <div class="inner fadeup">
+      <div class="eyebrow"><span class="tick"></span>WHAT CHANGED</div>
+      <h2>One client went from <em>$22k to $71k</em> in five months.</h2>
+      <p>Four-person agency. No SDR. No ad spend. We installed the system, ran the first sequences together, and handed them the keys. They still run it today without us.</p>
+      <div class="stats"><div class="stat"><div class="v">$22k → $71k</div><div class="l">monthly revenue in 5 months</div></div></div>
+      
+      <div class="note"><b>say:</b> Don't editorialize. Say the number and let it land. If you have a slide or screenshot of the month-over-month, this is the moment to show it.</div>
+    </div>
+    <div class="idx">05</div>
+  </section>
+
+  <section class="s social-proof" data-beat="social-proof">
+    <div class="inner fadeup">
+      <div class="eyebrow"><span class="tick"></span>MORE RECEIPTS</div>
+      <h2><em>34 qualified calls</em> booked in month one.</h2>
+      <p>That wasn't a lucky month. Across 40 accounts and 1.2 million cold emails sent, the pattern holds: when the fundamentals are in place, the system produces. Not always in month one. But reliably.</p>
+      <div class="stats"><div class="stat"><div class="v">1.2M</div><div class="l">cold emails sent</div></div><div class="stat"><div class="v">40</div><div class="l">accounts installed</div></div><div class="stat"><div class="v">34</div><div class="l">qualified calls, month one</div></div></div>
+      
+      <div class="note"><b>say:</b> Note the word 'qualified.' It matters. These aren't tire-kickers from a lead list — they're calls that matched the client's ICP. Stress that distinction explicitly.</div>
+    </div>
+    <div class="idx">06</div>
+  </section>
+
+  <section class="s mechanism-intro" data-beat="mechanism-intro">
+    <div class="inner fadeup">
+      <div class="eyebrow"><span class="tick"></span>THE METHOD</div>
+      <h2>We call it <em>The Cold Pipeline Install</em>.</h2>
+      <p>Not a lead-gen campaign. Not a retainer where we send emails on your behalf and you hope for the best. A system built inside your business, tuned to your ICP, and handed to you when it's running. You own it when we're done.</p>
+      
+      
+      <div class="note"><b>say:</b> This is the moment to draw the contrast with every agency that's burned them before. They sold output. We install infrastructure. Make that line clear before you walk through the steps.</div>
+    </div>
+    <div class="idx">07</div>
+  </section>
+
+  <section class="s mechanism-steps" data-beat="mechanism-steps">
+    <div class="inner fadeup">
+      <div class="eyebrow"><span class="tick"></span>STEP 1 OF 5</div>
+      <h2>We build the infrastructure your emails <em>actually land on</em>.</h2>
+      <p>Sending domains, warmed inboxes, DNS configuration, deliverability audits. Most cold email fails before a single message is written. We fix the foundation first so the rest of the work isn't wasted.</p>
+      
+      
+      <div class="note"><b>say:</b> Pause here and acknowledge that this sounds technical. Tell them they don't need to know how to do it — they just need to know it exists and that we handle it with them, not for them.</div>
+    </div>
+    <div class="idx">08</div>
+  </section>
+
+  <section class="s mechanism-steps" data-beat="mechanism-steps">
+    <div class="inner fadeup">
+      <div class="eyebrow"><span class="tick"></span>STEP 2 OF 5</div>
+      <h2>Then we get precise about <em>who we're targeting</em>.</h2>
+      <p>ICP definition, account criteria, list sourcing, and verification. We're not buying a list and blasting it. We're building a specific audience of accounts that look like your best-fit clients — the ones you'd want ten more of.</p>
+      
+      
+      <div class="note"><b>say:</b> Ask rhetorically: 'Who's your best current client? What do they have in common?' This is the exercise we run in the first session. Let them feel what precision looks like.</div>
+    </div>
+    <div class="idx">09</div>
+  </section>
+
+  <section class="s mechanism-steps" data-beat="mechanism-steps">
+    <div class="inner fadeup">
+      <div class="eyebrow"><span class="tick"></span>STEP 3 OF 5</div>
+      <h2>The copy is built around one thing: <em>the reply</em>.</h2>
+      <p>Short, specific, and relevant. Not a features list. Not a capabilities deck. A message that earns a response from someone who wasn't expecting to hear from you and has no reason to give you their time — yet.</p>
+      
+      
+      <div class="note"><b>say:</b> Read a real sequence line out loud here if you have one. The contrast between what most people send and what actually works is impossible to convey in a headline — demonstrate it.</div>
+    </div>
+    <div class="idx">10</div>
+  </section>
+
+  <section class="s mechanism-steps" data-beat="mechanism-steps">
+    <div class="inner fadeup">
+      <div class="eyebrow"><span class="tick"></span>STEP 4 OF 5</div>
+      <h2>We launch together and <em>tune until it's converting</em>.</h2>
+      <p>Open rates, reply rates, call-book rates. We track what matters and iterate fast. You're in the room for every optimization decision — not watching from a report we send you on Fridays.</p>
+      
+      
+      <div class="note"><b>say:</b> Emphasize the 'in the room' part. They've been burned by black-box agencies. The antidote isn't just better results — it's full visibility into what's happening and why.</div>
+    </div>
+    <div class="idx">11</div>
+  </section>
+
+  <section class="s mechanism-steps" data-beat="mechanism-steps">
+    <div class="inner fadeup">
+      <div class="eyebrow"><span class="tick"></span>STEP 5 OF 5</div>
+      <h2>Then we hand you a system your team can <em>run without us</em>.</h2>
+      <p>Documented, trained, and fully owned by your business. We don't want you dependent on us. A system you can't run without the vendor isn't a system — it's a subscription.</p>
+      
+      
+      <div class="note"><b>say:</b> This slide is the core positioning against lead-gen agencies. The whole model flips: they want dependency, we build toward exit. Say that plainly.</div>
+    </div>
+    <div class="idx">12</div>
+  </section>
+
+  <section class="s framework" data-beat="framework">
+    <div class="inner fadeup">
+      <div class="eyebrow"><span class="tick"></span>HOW IT WORKS</div>
+      <h2>Cold email is <em>infrastructure, not a campaign</em>.</h2>
+      <p>Campaigns end. Infrastructure compounds. Every week you run the system, you accumulate better data, tighter targeting, and more calibrated copy. Treat it like a sprint and you'll always be starting over. Treat it like a system and it behaves like one.</p>
+      
+      <ul><li>Deliverability is the floor — if you skip it, nothing else matters</li><li>Volume without targeting is noise, not pipeline</li><li>The best cold email sounds like a person, not a pitch</li><li>You iterate your way out of bad months — you don't restart</li></ul>
+      <div class="note"><b>say:</b> These aren't rules we invented. They're what 1.2 million emails taught us. If you have a specific lesson from a data point that illustrates one of these, drop it in here.</div>
+    </div>
+    <div class="idx">13</div>
+  </section>
+
+  <section class="s results" data-beat="results">
+    <div class="inner fadeup">
+      <div class="eyebrow"><span class="tick"></span>WHAT IT PRODUCES</div>
+      <h2><em>Within 30 days</em>, you know if the system is working.</h2>
+      <p>Not vanity metrics — pipeline visibility. You'll know your reply rate, your call-book rate, and what a full month of sends is likely to produce in qualified conversations. That's the number you've never had before.</p>
+      <div class="stats"><div class="stat"><div class="v">30 days</div><div class="l">to first real signal</div></div></div>
+      
+      <div class="note"><b>say:</b> Forecasting is the underlying promise here. They don't just want leads — they want to stop white-knuckling every slow month. Make that explicit.</div>
+    </div>
+    <div class="idx">14</div>
+  </section>
+
+  <section class="s honest-loser" data-beat="honest-loser">
+    <div class="inner fadeup">
+      <div class="eyebrow"><span class="tick"></span>WHEN IT DIDN'T WORK</div>
+      <h2>One client ran for six months and <em>we had to call it</em>.</h2>
+      <p>The infrastructure worked. The targeting was clean. The replies came in. But their offer wasn't differentiated enough to convert a cold stranger once they got on a call. That's not a cold email problem — and we should have caught it before we started. We didn't. That's on us. It's why we're stricter now about who we take on.</p>
+      
+      
+      <div class="note"><b>say:</b> Do not rush through this slide. The longer you sit with it, the more credible everything else becomes. A deck with no losses is a deck that's lying about the wins. Let the room feel the honesty of it.</div>
+    </div>
+    <div class="idx">15</div>
+  </section>
+
+  <section class="s pattern" data-beat="pattern">
+    <div class="inner fadeup">
+      <div class="eyebrow"><span class="tick"></span>WHAT THE WINS SHARE</div>
+      <h2>Every account that worked had an offer <em>a cold stranger could say yes to</em>.</h2>
+      <p>Not the most polished copy. Not the biggest list. Not the longest runway. A specific offer, a defined target, and a team willing to act on what the data shows. That's the common thread across every account that got real results.</p>
+      
+      
+      <div class="note"><b>say:</b> This is where you connect the honest-loser back to a positive lesson. The failure wasn't evidence the system is broken — it was evidence the system is honest. It only amplifies what's already there.</div>
+    </div>
+    <div class="idx">16</div>
+  </section>
+
+  <section class="s program" data-beat="program">
+    <div class="inner fadeup">
+      <div class="eyebrow"><span class="tick"></span>WHAT YOU GET</div>
+      <h2>A <em>done-with-you</em> build, start to finish.</h2>
+      <p>We don't hand you a course. We don't run the system for you and send a report. We install it alongside you — from infrastructure to first sequence to optimization — and you leave with something your team owns and can run.</p>
+      
+      <ul><li>Full infrastructure setup — domains, inboxes, warmup, deliverability</li><li>ICP definition and targeted list sourcing</li><li>Sequence writing with live copy review</li><li>Launch support and weekly optimization calls</li><li>Documented SOPs your team can run independently</li></ul>
+      <div class="note"><b>say:</b> Resist the urge to over-detail the deliverables here. The list is enough. What they care about is the outcome, not the line items. Let the bullets be short.</div>
+    </div>
+    <div class="idx">17</div>
+  </section>
+
+  <section class="s edge" data-beat="edge">
+    <div class="inner fadeup">
+      <div class="eyebrow"><span class="tick"></span>WHY THIS WORKS WHEN OTHERS DIDN'T</div>
+      <h2>You own the system. You <em>don't rent the leads</em>.</h2>
+      <p>Every lead-gen agency that's burned you was selling you output — appointments that stop when the contract ends. We're installing an asset. When the engagement is over, the system stays in your business. That's a fundamentally different deal.</p>
+      
+      
+      <div class="note"><b>say:</b> Name the lead-gen model directly here. Don't be polite about it. The audience has been burned. Acknowledging it out loud, clearly and without hedging, is what separates you from every other pitch they've heard.</div>
+    </div>
+    <div class="idx">18</div>
+  </section>
+
+  <section class="s decision" data-beat="decision">
+    <div class="inner fadeup">
+      <div class="eyebrow"><span class="tick"></span>TWO OPTIONS</div>
+      <h2>Stay referral-dependent, or install <em>something you control</em>.</h2>
+      <p>Option A: keep doing what you're doing. Hope the referrals keep coming. White-knuckle every slow month. Option B: 60 days from now, you have a system that runs whether or not you get a warm intro this week.</p>
+      
+      
+      <div class="note"><b>say:</b> Don't editorialize on which option is right. They know. State it plainly and let the contrast do the work. A soft, clean contrast lands harder than any pressure.</div>
+    </div>
+    <div class="idx">19</div>
+  </section>
+
+  <section class="s from-me" data-beat="from-me">
+    <div class="inner fadeup">
+      <div class="eyebrow"><span class="tick"></span>STRAIGHT TALK</div>
+      <h2>I built this because <em>I needed it first</em>.</h2>
+      <p>I'm not selling you something I theorized. I ran the agency, hit the panic month, built the system out of necessity, and then started helping others install it. I know what the slow months feel like from the inside. That's the only reason I can help you get out of them.</p>
+      
+      
+      <div class="note"><b>say:</b> Put the pitch voice completely down here. No structure, no framework. Talk like you're at dinner with a peer who's going through what you went through. If there's a specific moment from your own panic month you haven't told yet, this is the place for it.</div>
+    </div>
+    <div class="idx">20</div>
+  </section>
+
+  <section class="s qualification" data-beat="qualification">
+    <div class="inner fadeup">
+      <div class="eyebrow"><span class="tick"></span>WHO THIS IS FOR</div>
+      <h2>This works if you have an offer and want to <em>own your own pipeline</em>.</h2>
+      <p>We're specific about who we work with — not to be exclusive, but because we've seen what happens when the fit is wrong. Saying no is how we protect the people we say yes to.</p>
+      
+      <ul><li>FOR: agencies doing $20k–$80k/mo, primarily on referrals</li><li>FOR: owners who want a system they understand and control</li><li>NOT FOR: pre-offer or pre-revenue businesses</li><li>NOT FOR: anyone who wants us to close the calls for them</li></ul>
+      <div class="note"><b>say:</b> Read the 'not for' bullets slowly. Saying no out loud, in a webinar, is one of the most trust-building things you can do. It signals you're not desperate. It filters for the right room.</div>
+    </div>
+    <div class="idx">21</div>
+  </section>
+
+  <section class="s close" data-beat="close">
+    <div class="inner fadeup">
+      <div class="eyebrow"><span class="tick"></span>NEXT STEP</div>
+      <h2>If this sounds like the right fit, <em>let's find out</em>.</h2>
+      <p>Book a 30-minute call. No deck on our end — just a conversation about your agency, your current pipeline, and whether The Cold Pipeline Install makes sense for where you are right now. If it doesn't, we'll tell you that too.</p>
+      
+      
+      <div class="note"><b>say:</b> That last sentence — 'if it doesn't, we'll tell you that' — say it. It's the most important thing you can add to a soft close. You've spent the whole deck building trust. End on the same note. The link goes in the chat now.</div>
+    </div>
+    <div class="idx">22</div>
+  </section>
+<script>
+ // if anything here throws, the deck must still be readable — so reveal first, animate second.
+ try{
+   var io=new IntersectionObserver(function(es){es.forEach(function(e){e.isIntersecting&&e.target.classList.add('in')})},{threshold:.15});
+   document.querySelectorAll('.fadeup').forEach(function(e){io.observe(e)});
+   addEventListener('scroll',function(){var h=document.body.scrollHeight-innerHeight;document.getElementById('bar').style.width=(scrollY/h*100)+'%'});
+ }catch(err){ document.querySelectorAll('.fadeup').forEach(function(e){e.classList.add('in')}); }
+</script></body></html>

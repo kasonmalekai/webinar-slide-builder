@@ -1,0 +1,31 @@
+{
+  "_comment": "copy this to spec.json and replace everything. the more specific you are, the less generic the deck. vague in, vague out.",
+
+  "offer": "a done-with-you program that installs a cold email system for B2B agencies doing $20-80k/mo",
+  "audience": "agency owners doing $20-80k/mo who are still getting clients from referrals and are one bad month from panic",
+  "promise": "a predictable pipeline in 60 days without hiring a single SDR",
+
+  "mechanism": "The Cold Pipeline Install",
+  "_mechanism_note": "optional. leave it out and it names one for you. if you already have a name for your thing, put it here.",
+
+  "proof": [
+    "took a 4-person agency from $22k/mo to $71k/mo in 5 months",
+    "one client booked 34 qualified calls in month one",
+    "we've sent 1.2M cold emails across 40 accounts"
+  ],
+  "_proof_note": "optional but this is what makes the deck real. if you leave it empty every proof slide comes back as [YOUR NUMBER HERE] for you to fill in. it will not invent numbers for you.",
+
+  "not_for": "people with no offer yet, or anyone who wants us to also close the calls for them",
+  "_not_for_note": "optional. saying who it's NOT for is one of the highest-converting slides in the deck. use it.",
+
+  "notes": "we're positioned against agencies that sell 'leads'. we sell installed systems the client owns. audience has been burned by lead-gen agencies before and is skeptical of anyone promising appointments.",
+  "_notes_note": "optional. anything else that shapes the deck — objections, competitors, what they've already tried, your voice.",
+
+  "theme": "champagne",
+  "_theme_note": "optional. see them all with: node build.mjs --themes",
+  "_theme_presets": "champagne | boardroom | classroom | midnight | press | mono",
+  "_theme_tweak": "tweak one:  \"theme\": { \"preset\": \"boardroom\", \"accent\": \"#e11d48\" }",
+  "_theme_custom": "or bring your whole design system: { \"bg\":\"#fff\", \"ink\":\"#111\", \"ink2\":\"#444\", \"ink3\":\"#888\", \"accent\":\"#e11d48\", \"hair\":\"rgba(0,0,0,.12)\", \"headingFont\":\"Arial Black, sans-serif\", \"bodyFont\":\"Arial, sans-serif\", \"headingWeight\":900, \"accentStyle\":\"underline\", \"vignette\":false }",
+  "_theme_fonts": "a bare name (\"Playfair Display\") loads from Google Fonts. a stack with commas (\"Arial, sans-serif\") uses system fonts and downloads nothing.",
+  "_theme_accentstyle": "italic | bold | underline | highlight | plain"
+}
